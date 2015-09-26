@@ -1,0 +1,1 @@
+file:///home/beaubert/djangogirls-tutorial-fr.pdf
